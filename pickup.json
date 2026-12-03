@@ -1,5 +1,39 @@
 [
   {
+    "id": "43lvpl1-skv",
+    "createdAt": "2026-12-03T00:40:15.218Z",
+    "updatedAt": "2026-12-03T00:40:15.218Z",
+    "publishedAt": "2026-12-03T00:40:15.218Z",
+    "revisedAt": "2026-12-03T00:40:15.218Z",
+    "update": "20261211",
+    "name": "TYPY感謝祭ALL30%OFF",
+    "theme_1": "冬ボトム",
+    "sub_theme_1": "衝撃の10日間!!　TYPY感謝祭ALL30%OFFは12月11日から20日まで!!",
+    "category_1": "https://www.palcloset.jp/display/display/?mode=zSearch&section_cd=typ26120202&g=1&SearchItem.SORT_KEY=POPULARITY_DESC&type=01",
+    "allbtn_1": "https://www.palcloset.jp/display/display/?section_cd=typ26120211",
+    "theme_2": "ニット",
+    "sub_theme_2": "衝撃の10日間!!　TYPY感謝祭ALL30%OFFは12月11日から20日まで!!",
+    "category_2": "https://www.palcloset.jp/display/display/?mode=zSearch&section_cd=typ26120203&g=1&SearchItem.SORT_KEY=POPULARITY_DESC&type=01",
+    "allbtn_2": "https://www.palcloset.jp/display/display/?section_cd=typ26120212",
+    "theme_3": "アウター",
+    "sub_theme_3": "衝撃の10日間!!　TYPY感謝祭ALL30%OFFは12月11日から20日まで!!",
+    "category_3": "https://www.palcloset.jp/display/display/?mode=zSearch&section_cd=typ26120204&g=1&SearchItem.SORT_KEY=POPULARITY_DESC&type=01",
+    "allbtn_3": "https://www.palcloset.jp/display/display/?section_cd=typ26120213",
+    "theme4": "冬雑貨",
+    "sub_theme_4": "衝撃の10日間!!　TYPY感謝祭ALL30%OFFは12月11日から20日まで!!",
+    "category_4": "https://www.palcloset.jp/display/display/?mode=zSearch&section_cd=typ26120205&g=1&SearchItem.SORT_KEY=POPULARITY_DESC&type=01",
+    "allbtn_4": "https://www.palcloset.jp/display/display/?section_cd=typ26120214",
+    "keycolor": "#DC143C",
+    "font_type": [
+      "sans-serif"
+    ],
+    "i_or_c": [
+      "item"
+    ],
+    "pc_img_url": "https://drive.google.com/file/d/1s_qLyUhzNqtq99fom0KCWCFwYjTEGO2B/view?usp=sharing",
+    "sp_img_url": "https://drive.google.com/file/d/1HY4xB5gjyUc9xdrCKRMkgDUbNQ_1QCDW/view?usp=sharing"
+  },
+  {
     "id": "dgru_b3m5yf",
     "createdAt": "2026-11-25T01:41:38.999Z",
     "updatedAt": "2026-11-25T02:42:28.133Z",
