@@ -1,5 +1,39 @@
 [
   {
+    "id": "972a56kmjuym",
+    "createdAt": "2026-12-28T03:35:00.945Z",
+    "updatedAt": "2026-12-28T03:35:00.945Z",
+    "publishedAt": "2026-12-28T03:35:00.945Z",
+    "revisedAt": "2026-12-28T03:35:00.945Z",
+    "update": "20261228",
+    "name": "下半期TYPYベストアワード2026　みんなに愛された名品、ついに発表。",
+    "theme_1": "BESTアウター賞",
+    "sub_theme_1": "機能付き、マルチウェイなど高コスパなアウターが勢ぞろい！",
+    "category_1": "https://www.palcloset.jp/display/display/?mode=zSearch&section_cd=typ26122801&SearchItem.SORT_KEY=FAVORITE_DESC&type=01",
+    "allbtn_1": "https://www.palcloset.jp/display/display/?mode=zSearch&b=typy&c=12&SearchItem.SORT_KEY=POPULARITY_DESC&type=01",
+    "theme_2": "BESTトップス賞",
+    "sub_theme_2": "アウターを着るシーズンだからこそ、脱いだ時もオシャレにこだわりたい♡",
+    "category_2": "https://www.palcloset.jp/display/display/?mode=zSearch&section_cd=typ26122802&SearchItem.SORT_KEY=FAVORITE_DESC&type=01",
+    "allbtn_2": "https://www.palcloset.jp/display/display/?mode=zSearch&b=typy&c=11&SearchItem.SORT_KEY=POPULARITY_DESC&type=01",
+    "theme_3": "BESTボトムス賞",
+    "sub_theme_3": "きれい見えするスカートもパンツも。「楽ちんでおしゃれ」ボトムスはTYPYの得意分野です。",
+    "category_3": "https://www.palcloset.jp/display/display/?mode=zSearch&section_cd=typ26122803&SearchItem.SORT_KEY=POPULARITY_DESC&type=01",
+    "allbtn_3": "https://www.palcloset.jp/display/display/?mode=zSearch&b=typy&c=13&SearchItem.SORT_KEY=POPULARITY_DESC&type=01",
+    "theme4": "BEST雑貨賞",
+    "sub_theme_4": "BAGからブーツまで、冬コーデを格上げしてくれるアイテムです。",
+    "category_4": "https://www.palcloset.jp/display/display/?mode=zSearch&section_cd=typ26122804&SearchItem.SORT_KEY=POPULARITY_DESC&type=01",
+    "allbtn_4": "https://www.palcloset.jp/display/display/?mode=zSearch&b=typy&c=17&SearchItem.SORT_KEY=POPULARITY_DESC&type=01",
+    "keycolor": "#ffa500",
+    "font_type": [
+      "sans-serif"
+    ],
+    "i_or_c": [
+      "item"
+    ],
+    "pc_img_url": "https://lh3.googleusercontent.com/d/1zi4m-u29MA4v0rHW1W8y4jyvNXvm96IW",
+    "sp_img_url": "https://lh3.googleusercontent.com/d/1oci-WJbMn73nabVKKqsKwJU9l_iP9eZT"
+  },
+  {
     "id": "1g4g8ay-lm",
     "createdAt": "2026-12-07T01:43:31.529Z",
     "updatedAt": "2026-12-07T01:52:36.449Z",
